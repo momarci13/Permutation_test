@@ -1,0 +1,23 @@
+\begin{table}
+\tbl{Diagnostics and oracle checks for the split test}{%
+\begin{tabular}{lcccccccc}
+Design & $n$ & $R$ & $\eta$ & Peak & $s_\kappa/\hat\kappa$ & Cov.\ $2s_\kappa$ & Cov.\ Cheb. & Flag \\[2pt]
+D1 & 300 & 400 & 0.063 & 10.7 & 0.229 & 0.965 & 0.998 & 0.863 \\
+D1 & 1000 & 200 & 0.028 & 14.3 & 0.140 & 0.985 & 1.000 & 0.945 \\
+HET & 300 & 600 & 0.106 & -- & 0.350 & 0.935 & 0.985 & 0.912 \\
+HET & 1000 & 200 & 0.064 & 33.5 & 0.256 & 0.940 & 0.990 & 0.990 \\
+HET2 & 300 & 400 & 0.105 & 18.1 & 0.373 & 0.907 & 0.993 & 0.880 \\
+\\[-4pt]
+ & & & \multicolumn{3}{c}{Oracle, true errors} & \multicolumn{3}{c}{Held-out residuals} \\
+Design & $n$ & sd$(z)$ & Exact $\chi^2_1$ & Flip & Perm & Flip & Perm & Stud $\chi^2_1$ \\[2pt]
+D1 & 300 & 0.96 & 0.035 & 0.035 & 0.043 & 0.025 & 0.037 & 0.030 \\
+D1 & 1000 & 0.98 & 0.065 & 0.075 & 0.060 & 0.070 & 0.060 & 0.065 \\
+HET & 300 & -- & -- & -- & -- & 0.050 & 0.142 & 0.043 \\
+HET & 1000 & 0.96 & 0.035 & 0.050 & 0.190 & 0.055 & 0.170 & 0.050 \\
+HET2 & 300 & 1.01 & 0.048 & 0.060 & 0.170 & 0.048 & 0.168 & 0.043 \\
+\end{tabular}}
+\label{tab:diag}
+\begin{tabnote}
+$\eta$, median of $\max_iu_i^2$; Peak, median held-out peak-to-average ratio of $\hat g$; $s_\kappa/\hat\kappa$, median relative standard error; Cov., coverage of $\kappa$ by $\hat\kappa\pm2s_\kappa$ and by the Chebyshev interval $\hat\kappa\pm0.05^{-1/2}s_\kappa$; Flag, agreement of the rule $2\bar\Phi(z_{0.975}\hat\kappa^{-1/2})>0.075$ with the same rule at the true $\kappa$; sd$(z)$, standard deviation of $z=u\T\varepsilon_2/v^{1/2}$, which is exactly standard normal; Exact $\chi^2_1$, the test $z^2\ge\chi^2_{1,0.95}$, valid by construction; lower panel, null rejection rates at $\alpha=0.05$; the HET replicates at $n=300$ predate the oracle columns.
+\end{tabnote}
+\end{table}

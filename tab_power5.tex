@@ -1,0 +1,20 @@
+\begin{table}
+\tbl{Rejection rates at $\alpha=0.05$; $n=500$ unless stated}{%
+\begin{tabular}{lccccccc}
+ & & \multicolumn{2}{c}{Split test} & \multicolumn{2}{c}{Fixed sieve} & & \\
+Design & $R$ & Perm & Flip & Perm & Flip & Combined & CvM \\[2pt]
+\multicolumn{8}{l}{\textit{Outside the sieve span}} \\
+D7, $a=12$ & 200 & 0.355 & 0.340 & 0.105 & 0.070 & 0.240 & 0.140 \\
+D7, $a=16$ & 200 & 0.670 & 0.665 & 0.065 & 0.040 & 0.555 & 0.290 \\
+D7, $a=24$ & 200 & 0.980 & 0.975 & 0.180 & 0.055 & 0.965 & 0.420 \\
+D7H, $a=16$ & 200 & 0.355 & 0.180 & 0.225 & 0.050 & 0.155 & 0.205 \\
+\multicolumn{8}{l}{\textit{Inside the sieve span}} \\
+D3 & 200 & 0.080 & 0.070 & 0.255 & 0.240 & 0.165 & 0.275 \\
+MF, $a=0.5$ & 200 & 0.155 & 0.155 & 0.690 & 0.650 & 0.510 & 0.200 \\
+MF, $a=0.75$ & 200 & 0.565 & 0.545 & 0.970 & 0.960 & 0.950 & 0.340 \\
+\end{tabular}}
+\label{tab:power}
+\begin{tabnote}
+Sieve with $M=45$; Flip for the sieve uses leverage-adjusted residuals; Combined, Bonferroni combination of the two sign-flip p-values; CvM, Cram\'er--von Mises test with Rademacher wild bootstrap \citep{Stute1998}. Monte Carlo standard errors are at most 0.035.
+\end{tabnote}
+\end{table}

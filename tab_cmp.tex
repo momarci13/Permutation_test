@@ -1,0 +1,16 @@
+\begin{table}
+\tbl{Rejection rates at $\alpha=0.05$ with heteroscedastic, non-normal errors}{%
+\begin{tabular}{lccccccc}
+Design & $R$ & Flip & Flip$^{w}$ & Flip$_1$ & Flip$_1^{w}$ & RP & PCM \\[2pt]
+Skewed, $n=100$, null & 500 & 0.040 & 0.038 & 0.062 & 0.052 & 0.080 & 0.058 \\
+Skewed, $n=200$, null & 500 & 0.044 & 0.032 & 0.044 & 0.034 & 0.106 & 0.034 \\
+$t_5$, $n=100$, null & 500 & 0.038 & 0.034 & 0.048 & 0.040 & 0.076 & 0.038 \\
+$t_5$, $n=200$, null & 500 & 0.038 & 0.042 & 0.042 & 0.044 & 0.108 & 0.048 \\
+Skewed, $n=200$, D7 & 300 & 0.103 & 0.130 & 0.170 & 0.170 & 0.107 & 0.183 \\
+$t_5$, $n=200$, D7 & 300 & 0.083 & 0.103 & 0.130 & 0.147 & 0.127 & 0.147 \\
+\end{tabular}}
+\label{tab:cmp}
+\begin{tabnote}
+Flip, two-sided sign-flip test of Algorithm~1; Flip$^{w}$, the same with the variance-weighted direction; subscript 1, one-sided versions; RP, residual-prediction type test with a random-forest direction and homoscedastic normal calibration, one-sided; PCM, projected-covariance type test with the variance-weighted direction and studentized normal calibration, one-sided. D7 has $a=24$. Monte Carlo standard errors are at most 0.022.
+\end{tabnote}
+\end{table}

@@ -1,0 +1,17 @@
+\begin{table}
+\tbl{Rejection rates at $\alpha=0.05$ of the split test with a fixed learner under heteroscedastic errors and small samples}{%
+\begin{tabular}{llcccccc}
+ & & \multicolumn{3}{c}{Sign flip} & & & \\
+Errors & $n$ & Oracle & Estimated & Adjusted & Permutation & Stud perm & Stud $\chi^2_1$ \\[2pt]
+normal & 40 & 0.051 & 0.025 & 0.072 & 0.030 & 0.027 & 0.014 \\
+normal & 80 & 0.049 & 0.031 & 0.055 & 0.042 & 0.033 & 0.021 \\
+normal & 160 & 0.050 & 0.042 & 0.049 & 0.053 & 0.044 & 0.036 \\
+skewed & 40 & 0.045 & 0.024 & 0.078 & 0.034 & 0.026 & 0.013 \\
+skewed & 80 & 0.049 & 0.031 & 0.055 & 0.039 & 0.032 & 0.024 \\
+skewed & 160 & 0.051 & 0.041 & 0.053 & 0.058 & 0.042 & 0.035 \\
+\end{tabular}}
+\label{tab:ex}
+\begin{tabnote}
+Oracle, reference built from the true errors; Estimated, from the held-out residuals; Adjusted, from residuals rescaled by $(1+\tilde h_i)^{-1/2}$; 3000 replicates per row, $B=199$, Monte Carlo standard errors at most 0.005.
+\end{tabnote}
+\end{table}

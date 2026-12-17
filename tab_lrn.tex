@@ -1,0 +1,15 @@
+\begin{table}
+\tbl{Rejection rates of the two-sided sign-flip split test at $\alpha=0.05$ with different direction learners}{%
+\begin{tabular}{lccccc}
+Design & $R$ & KAN & MLP & RF & Bonf \\[2pt]
+D7, $a=16$, $n=500$ & 200 & 0.675 & 0.885 & 0.125 & 0.815 \\
+Single index, $n=200$ & 200 & 0.170 & 0.235 & 0.130 & 0.160 \\
+Single index, $n=500$ & 200 & 0.565 & 0.835 & 0.510 & 0.795 \\
+MF, $a=0.75$, $n=200$ & 200 & 0.155 & 0.075 & 0.215 & 0.145 \\
+MF, $a=0.75$, $n=500$ & 200 & 0.545 & 0.295 & 0.705 & 0.645 \\
+\end{tabular}}
+\label{tab:lrn}
+\begin{tabnote}
+KAN, ensemble of Kolmogorov--Arnold networks; MLP, ensemble of one-hidden-layer perceptrons; RF, random forest; Bonf, Bonferroni combination of the three. Monte Carlo standard errors are at most 0.035.
+\end{tabnote}
+\end{table}
